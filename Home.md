@@ -148,17 +148,17 @@ to install. Here are a few used by the Ascii Artists at Asciiville but not
 included in the Asciiville project:
 
 - [aview](http://aa-project.sourceforge.net/aview/), ASCII art image viewer: `sudo apt install aview`; `asciiview image.png`
-- [bat](https://github.com/sharkdp/bat), a `cat` clone with syntax highlighting and Git integration
+- [bat](https://github.com/sharkdp/bat), a `cat` clone with syntax highlighting and `git` integration
 - `cmatrix` : `sudo apt install cmatrix`; `cmatrix -a -b`
-- `curl parrot.live` : Watch a parrot groove
-- `telnet towel.blinkenlights.nl` : Watch Star Wars in ASCII text in your terminal:
+- `curl parrot.live` : watch a parrot groove
+- `telnet towel.blinkenlights.nl` : watch 'Star Wars' in ASCII text in your terminal:
 - `libaa-bin` : `sudo apt install libaa-bin`
     - aafire, aainfo, aasavefont, and aatest programs
     - demonstrate the capabilities of the aalib library
-    - aafire displays burning ASCII art flames.
-    - aainfo displays information about what drivers aalib will use for the display, keyboard, and mouse, and what parameters, such as screen size those drivers will use.
-    - aasavefont saves a font to a file.
-    - aatest tests the capabilities of aalib.
+    - `aafire` displays burning ASCII art flames
+    - `aainfo` displays info about the drivers and parameters aalib will use
+    - `aasavefont` saves a font to a file
+    - `aatest` tests the capabilities of aalib
 - `caca-utils` : `apt-get install caca-utils`
     - cacaclock
     - cacademo
