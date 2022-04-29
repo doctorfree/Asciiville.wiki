@@ -1,9 +1,109 @@
-Welcome to the Asciiville wiki.
+# Asciiville Wiki
 
-## Pages
+Welcome to Asciiville!
 
-- [Asciiville Introduction](https://github.com/doctorfree/Asciiville/wiki/Introduction) : A brief introduction to the commands included in Asciiville and their usage
-- [History of Character Based Art](Ascii-Art-History) : A brief history of the development of text based art over the millenia, concrete poetry to typewriter art to ASCII and ANSI art
+The [Asciiville](https://github.com/doctorfree/Asciiville#readme)
+project integrates and extends ASCII art, ASCII animations, and several
+ASCII utilities to provide a lightweight, rich, powerful, and flexible
+character based environment for Linux platforms.
+
+## Overview
+
+Asciiville provides several commands to manage and augment a Linux
+console environment. The `asciiville` command acts as the primary
+user interface and front-end for a variety of terminal commands,
+`tmux` sessions, ASCII art displays, ASCII animations, and launching
+character based utilities. The `asciiville` command can be used to launch:
+
+* The lightweight character based system monitor, `btop`
+* The lightweight character based web browser, `lynx` or `w3m`
+* The lightweight character based mail client, `mutt`
+* The lightweight character based FTP client, `cbftp`
+* The lightweight character based music player, `mpcplus`
+* The lightweight character based file manager, `ranger`
+* The lightweight character based disk usage analyzer, `gdu`
+* One or more terminal emulators running a command
+* A tmux session
+* A command line web search
+* A zoomable map of the world
+* A command line character based Twitter client
+* A network download/upload speed test
+* The AAlib BB demo running in a tmux session (Debian based systems only)
+* Character based ASCII art and image to ascii conversion utility `jp2a`
+* Display system info
+* Display the Phase of the Moon
+* Display a weather report
+* Display the MusicPlayerPlus or RoonCommandLine interactive menus
+* Any character based client the user wishes to run
+* One of several ASCIImatics animations optionally accompanied by audio
+
+Integration is provided for:
+
+* [btop](https://github.com/doctorfree/Asciiville/btop/README.md), character based system monitor
+* [cbftp](https://github.com/doctorfree/Asciiville/cbftp/README), character based FTP client
+* [ddgr](https://github.com/doctorfree/Asciiville/ddgr/README.md), command line web search
+* [lynx](https://lynx.invisible-island.net/), character based web browser
+* [w3m](http://w3m.sourceforge.net/), another character based web browser
+* [mutt](http://www.mutt.org/), character based email client
+* [ranger](https://ranger.github.io/), character based file manager
+* [gdu](https://github.com/dundee/gdu#readme), character based disk usage analyzer
+* [mpcplus](https://github.com/doctorfree/MusicPlayerPlus/blob/master/mpcplus/README.md), featureful ncurses based Music Player client
+* [mplayer](http://mplayerhq.hu/design7/info.html), a media player
+* [asciimatics](https://github.com/peterbrittain/asciimatics) - automatically display a variety of character based animation effects
+* [asciinema](https://asciinema.org/) - automatically create ascii character based video clips
+* [rainbowstream](https://github.com/orakaro/rainbowstream) - command line character based Twitter client
+    * See [the rainbowstream usage manual](https://rainbowstream.readthedocs.io/en/latest/#usage) to get started
+* [mapscii](https://github.com/rastapasta/mapscii#readme), zoomable map of the world
+* [tmux](https://github.com/tmux/tmux/wiki), a terminal multiplexer
+* [wttr.in](https://github.com/chubin/wttr.in), console-oriented weather report
+* Enhanced key bindings for extended control of terminal windows
+* Several terminal emulators
+    * xfce4-terminal
+    * gnome-terminal
+    * tilix
+    * cool-retro-term
+* [MusicPlayerPlus](https://github.com/doctorfree/MusicPlayerPlus#readme), character based suite of commands to manage music server and player
+* [RoonCommandLine](https://github.com/doctorfree/RoonCommandLine#readme), command line control of the Roon audio system over a local network
+
+## Asciiville Commands
+
+Asciiville adds the following commands to your system:
+
+* **asciiville** : primary user interface, invokes terminal emulators, ascii animations, system monitor, mail client, file manager, web browser, and more
+* **btop** : character based system monitor
+* **cbftp** : character based FTP client
+* **ascinit** : one-time initializaton of a user's Asciiville configuration
+* **btop-tmux** : runs btop in a tmux session
+* **bb-tmux** : runs aalib bb demo in a tmux session
+* **asciisplash** : fun ascii art screens using ASCIImatics animations. Ascii art commands:
+    * **asciiart** : ASCIImatics animated art images
+    * **asciijulia** : ASCIImatics animated zoom on a Julia Set
+    * **asciiplasma** : ASCIImatics animated plasma graphic
+    * **asciimpplus** : ASCIImatics animated Music Player Plus splash screen
+* **chktermcolor** : checks if a terminal has 24-bit true color support
+* **ddgr** : command line web search
+* **jp2a** : image to ascii conversion utility
+* **mapscii** : character based zoomable map of the world
+* **rainbowstream** : command line Twitter client
+* **set_xfce_trans** : sets an xfce4-terminal window's transparency level
+
+Two companion repositories that may be of interest to Linux command line users
+are the [MusicPlayerPlus project](https://github.com/doctorfree/MusicPlayerPlus)
+and the [RoonCommandLine project](https://gitlab.com/doctorfree/RoonCommandLine).
+
+The MusicPlayerPlus project provides integration and extension of several
+character based audio packages designed to stream and play music. The project
+includes the `mpcplus` character based Music Player Daemon (MPD) client as
+well as several commands to provide a powerful and flexible command line
+driven audio command environment.
+
+The RoonCommandLine project provides Bash and Python scripts to enable
+command line control of the Roon audio system over a local network using
+the Python Roon API.
+
+## Articles
+
+- [History of ASCII Art](History-Ascii-Art) : A brief history of the development of text based art over the millenia, concrete poetry to typewriter art to ASCII and ANSI art
 
 ## Man Pages
 
