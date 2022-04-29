@@ -104,11 +104,11 @@ called "artpacks" and the community of artists almost vanished.
 ## The Resurrection of ASCII and ANSI Art
 
 ASCII and ANSI art resurrected in 2022 with the publication of
-["Asciiville"](https://github.com/doctorfree/Asciiville#readme),
-a compendium of art, animation, utilities, and integrated components all
-utilizing character based graphics. Haha! Just kidding. Asciiville leverages
-the resurgence of interest in character based graphics accompanied by many
-recent advances like Figlet Fonts, Lolcat, lsd, asciimatics, asciinema,
+["Asciiville"](https://github.com/doctorfree/Asciiville#readme), a
+compendium of art, animation, utilities, and integrated components all
+utilizing character based graphics. Haha! Just kidding &#1F600;. Asciiville
+leverages the resurgence of interest in character based graphics accompanied
+by many recent advances like Figlet Fonts, Lolcat, lsd, asciimatics, asciinema,
 btop, jp2a, cbftp, and more. These modern utilities and character based
 components have breathed new life into the ASCII art community and produced
 many beautiful works of art and animation.
