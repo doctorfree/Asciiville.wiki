@@ -14,6 +14,7 @@ Welcome to the Asciiville wiki.
 - [asciiplasma(1)](asciiplasma.1) : ASCIImatics animation featuring Plasma effect
 - [asciisplash-tmux(1)](asciisplash-tmux.1) : ASCIImatics animations in Tmux front-end
 - [asciisplash(1)](asciisplash.1) : ASCIImatics animations front-end
+- [btop(1)](btop.1) : character based system monitor
 - [cbftp(1)](cbftp.1) : character based FTP client
 - [show_ascii_art(1)](show_ascii_art.1) : ASCII art generation and display
 
