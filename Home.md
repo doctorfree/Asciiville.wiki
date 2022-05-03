@@ -128,6 +128,8 @@ the Python Roon API.
 - [btop(1)](btop.1) : character based system monitor
 - [cbftp(1)](cbftp.1) : character based FTP client
 - [show_ascii_art(1)](show_ascii_art.1) : ASCII art generation and display
+- [show_moon(1)](show_moon.1) : display the phase of the Moon
+- [show_weather(1)](show_weather.1) : display a weather report
 
 ## Videos
 
