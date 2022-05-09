@@ -115,6 +115,7 @@ the Python Roon API.
 ## Articles
 
 - [History of ASCII Art](History-Ascii-Art) : A brief history of the development of text based art over the millenia, concrete poetry to typewriter art to ASCII and ANSI art
+- [Adding and Viewing Art Galleries](Adding-Art-Galleries) : A brief tutorial introduction to generating a new ASCII Art gallery and viewing it
 - [ASCII Art Tools](Tools-Ascii-Art) : Several tools for drawing and painting ASCII Art not included in Asciiville
 
 ## Man Pages
