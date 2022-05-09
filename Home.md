@@ -9,17 +9,35 @@ character based environment for Linux platforms.
 
 ## Table of contents
 
-1. [Overview](#overview)
-1. [Asciiville Commands](#asciiville-commands)
 1. [Articles](#articles)
     1. [ASCII Art History](#ascii-art-history)
     1. [Adding and Viewing Art Galleries](#adding-and-viewing-art-galleries)
     1. [ASCII Art Tools](#ascii-art-tools)
+1. [Overview](#overview)
+1. [Asciiville Commands](#asciiville-commands)
 1. [Man Pages](#man-pages)
 1. [Videos](#videos)
 1. [Screenshots](#screenshots)
 1. [Companion repositories](#companion-repositories)
 1. [See Also](#see-also)
+
+## Articles
+
+### ASCII Art History
+
+[ASCII Art History](Ascii-Art-History) provides us with a brief history
+of the development of text based art over the millenia, concrete poetry to
+typewriter art to ASCII and ANSI art.
+
+### Adding and Viewing Art Galleries
+
+[Adding and Viewing Art Galleries](Adding-Art-Galleries) details a brief
+tutorial introduction to generating a new ASCII Art gallery and viewing it.
+
+### ASCII Art Tools
+
+[ASCII Art Tools](Tools-Ascii-Art) describes several tools not included in
+Asciiville that may be of use in drawing and painting ASCII Art
 
 ## Overview
 
@@ -114,24 +132,6 @@ driven audio command environment.
 The RoonCommandLine project provides Bash and Python scripts to enable
 command line control of the Roon audio system over a local network using
 the Python Roon API.
-
-## Articles
-
-### ASCII Art History
-
-[ASCII Art History](Ascii-Art-History) provides us with a brief history
-of the development of text based art over the millenia, concrete poetry to
-typewriter art to ASCII and ANSI art.
-
-### Adding and Viewing Art Galleries
-
-[Adding and Viewing Art Galleries](Adding-Art-Galleries) details a brief
-tutorial introduction to generating a new ASCII Art gallery and viewing it.
-
-### ASCII Art Tools
-
-[ASCII Art Tools](Tools-Ascii-Art) describes several tools not included in
-Asciiville that may be of use in drawing and painting ASCII Art
 
 ## Man Pages
 
