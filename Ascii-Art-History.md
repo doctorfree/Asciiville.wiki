@@ -1,5 +1,6 @@
 <p float="left">
   <img src="pics/NYT.jpg" style="width:700px;height:400px;">
+New York Times, October 11, 1966: Studies in Perception I - Computer Nude<br/>
 </p>
 
 ASCII art is a graphic design technique that uses computers for presentation
@@ -126,3 +127,39 @@ by many recent advances like [Figlet Fonts](http://www.figlet.org/),
 and more. These modern utilities and character based
 components have breathed new life into the ASCII art community and produced
 many interesting works of art and animation.
+
+## Appendix
+
+Jim Boulton has written
+[a fascinating article](https://jimboulton.medium.com/studies-in-perception-a-restoration-story-241cd8c75ab1)
+on the history and restoration of *Computer Nude* from Ken Knowlton and Leon
+Harmon's "Studies in Perception I". He provides the technical details of the
+artwork's construction along with juicy historical tidbits:
+
+  > *Computer Nude* was made at Bell Labs on an IBM 7094, a $2 million investment
+  > at the time. A black and white photograph of the dancer and choreographer
+  > Deborah Hay was reduced to a grid of grey squares. Symbols from a telephony
+  > circuit diagram were then assigned to the greyscale values of those squares.
+
+  > The resulting 12 feet by 5 feet print was hung on the wall at Bell Labs.
+  > Causing outrage, it was removed after a single day. Harmon and Knowlton were
+  > told not to associate the name of Bell Labs with the artwork in any way.
+
+  > Robert Rauschenberg was more impressed, using the image as the backdrop to his
+  > press conference when he launched E.A.T. (Experiments in Art and Technology).
+  > It was subsequently reproduced in The New York Times, becoming the
+  > publication’s first full-frontal nude. Bell Labs put it back on the wall.
+
+Of interest to Kubrick fans, the photographer who took the original photograph
+of the model used in *Computer Nude* was Max Matthews. In 1961, Matthews
+programmed the same IBM 7094 later used to generate *Computer Nude* to play
+snippets from the song "Daisy Bell". Arthur C Clarke was visiting Bell Labs
+at the time and incorporated the rendition into "2001: A Space Odyssey".
+This was the computer that made the first computer nude AND it was HAL's
+voice singing "Daisy"!!!
+
+<p float="left">
+  <img src="pics/computer-nude-artists.png" style="width:800px;height:800px;">
+Ken Knowlton and Leon Harmon<br/>
+</p>
+
