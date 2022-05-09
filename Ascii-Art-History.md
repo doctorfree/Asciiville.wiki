@@ -1,6 +1,6 @@
 <p float="left">
   <img src="pics/NYT.jpg" style="width:700px;height:400px;">
-New York Times, October 11, 1966: Studies in Perception I - Computer Nude<br/>
+<br/>New York Times, October 11, 1966: Studies in Perception I - Computer Nude<br/>
 </p>
 
 ASCII art is a graphic design technique that uses computers for presentation
