@@ -5,7 +5,7 @@
 
 ASCII art is a graphic design technique that uses computers for presentation
 and consists of pictures pieced together from the 95 printable (from a total
-of 128) characters defined by the 1963 *ASCII Standard*. Some Ascii Art uses
+of 128) characters defined by the 1963 *ASCII Standard*. Some Ascii art uses
 ASCII compliant character sets with proprietary extended set of characters
 (beyond the 128 characters of standard 7-bit ASCII). The term is also loosely
 used to refer to text based visual art in general. ASCII art can be created
@@ -152,7 +152,7 @@ artwork's construction along with some great historical tidbits:
 
 Of interest to Kubrick fans, the photographer who took the original photograph
 of the model used in *Computer Nude* was Max Matthews. In 1961, Matthews
-programmed the same IBM 7094 later used to generate *Computer Nude* to play
+programmed the same IBM 7094 (later used to generate *Computer Nude*) to play
 snippets from the song "Daisy Bell". Arthur C Clarke was visiting Bell Labs
 at the time and incorporated the rendition into "2001: A Space Odyssey".
 This was the computer that made the first computer nude AND it was HAL's
