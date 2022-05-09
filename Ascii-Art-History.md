@@ -134,7 +134,7 @@ Jim Boulton has written
 [a fascinating article](https://jimboulton.medium.com/studies-in-perception-a-restoration-story-241cd8c75ab1)
 on the history and restoration of *Computer Nude* from Ken Knowlton and Leon
 Harmon's "Studies in Perception I". He provides the technical details of the
-artwork's construction along with juicy historical tidbits:
+artwork's construction along with some great historical tidbits:
 
   > *Computer Nude* was made at Bell Labs on an IBM 7094, a $2 million investment
   > at the time. A black and white photograph of the dancer and choreographer
