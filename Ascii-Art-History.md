@@ -1,3 +1,6 @@
+<p float="left">
+  <img src="pics/NYT.jpg" style="width:700px;height:400px;">
+</p>
 
 ASCII art is a graphic design technique that uses computers for presentation
 and consists of pictures pieced together from the 95 printable (from a total
@@ -13,6 +16,11 @@ Among the oldest known examples of ASCII art are the creations by computer-art
 pioneer Kenneth Knowlton from around 1966, who was working for Bell Labs at the
 time. "Studies in Perception I" by Ken Knowlton and Leon Harmon from 1966 shows
 some examples of their early ASCII art.
+
+<p float="left">
+Studies in Perception I - Telephone<br/>
+  <img src="pics/phone.jpg" style="width:300px;height:200px;">
+</p>
 
 ASCII art was invented, in large part, because early printers often lacked
 graphics ability and thus characters were used in place of graphic marks.
