@@ -1,4 +1,3 @@
-# ASCII Art History
 
 ASCII art is a graphic design technique that uses computers for presentation
 and consists of pictures pieced together from the 95 printable (from a total

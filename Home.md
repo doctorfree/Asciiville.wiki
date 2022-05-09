@@ -12,7 +12,7 @@ character based environment for Linux platforms.
 1. [Overview](#overview)
 1. [Asciiville Commands](#asciiville-commands)
 1. [Articles](#articles)
-    1. [History of ASCII Art](#history-of-ascii-art)
+    1. [ASCII Art History](#ascii-art-history)
     1. [Adding and Viewing Art Galleries](#adding-and-viewing-art-galleries)
     1. [ASCII Art Tools](#ascii-art-tools)
 1. [Man Pages](#man-pages)
@@ -117,9 +117,9 @@ the Python Roon API.
 
 ## Articles
 
-### History of ASCII Art
+### ASCII Art History
 
-[History of ASCII Art](History-Ascii-Art) provides us with a brief history
+[ASCII Art History](Ascii-Art-History) provides us with a brief history
 of the development of text based art over the millenia, concrete poetry to
 typewriter art to ASCII and ANSI art.
 
