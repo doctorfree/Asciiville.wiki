@@ -5,13 +5,13 @@ New York Times, October 11, 1966: Studies in Perception I - Computer Nude<br/>
 
 ASCII art is a graphic design technique that uses computers for presentation
 and consists of pictures pieced together from the 95 printable (from a total
-of 128) characters defined by the ASCII Standard from 1963 and ASCII compliant
-character sets with proprietary extended characters (beyond the 128 characters
-of standard 7-bit ASCII). The term is also loosely used to refer to text based
-visual art in general. ASCII art can be created with any text editor, and is
-often used with free-form languages. Most examples of ASCII art require a
-fixed-width font (non-proportional fonts, as on a traditional typewriter) such
-as Courier for presentation.
+of 128) characters defined by the 1963 *ASCII Standard*. Some Ascii Art uses
+ASCII compliant character sets with proprietary extended set of characters
+(beyond the 128 characters of standard 7-bit ASCII). The term is also loosely
+used to refer to text based visual art in general. ASCII art can be created
+with any text editor, and is often used with free-form languages. Most examples
+of ASCII art require a fixed-width font (non-proportional fonts, as on a
+traditional typewriter) such as Courier for presentation.
 
 Among the oldest known examples of ASCII art are the creations by computer-art
 pioneer Kenneth Knowlton from around 1966, who was working for Bell Labs at the
