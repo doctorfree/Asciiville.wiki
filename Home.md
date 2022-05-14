@@ -10,9 +10,9 @@ character based environment for Linux platforms.
 ## Table of contents
 
 1. [Articles](#articles)
-    1. [ASCII Art History](#ascii-art-history)
-    1. [Adding and Viewing Art Galleries](#adding-and-viewing-art-galleries)
-    1. [ASCII Art Tools](#ascii-art-tools)
+    1. [ASCII Art History](Ascii-Art-History)
+    1. [Adding and Viewing Art Galleries](Adding-Art-Galleries)
+    1. [ASCII Art Tools](Tools-Ascii-Art)
 1. [Overview](#overview)
 1. [Asciiville Commands](#asciiville-commands)
 1. [Man Pages](#man-pages)
@@ -142,11 +142,14 @@ the Python Roon API.
 - [asciiplasma(1)](asciiplasma.1) : ASCIImatics animation featuring Plasma effect
 - [asciisplash-tmux(1)](asciisplash-tmux.1) : ASCIImatics animations in Tmux front-end
 - [asciisplash(1)](asciisplash.1) : ASCIImatics animations front-end
+- [ascinit(1)](ascinit.1) : initialize the Asciiville environment
 - [btop(1)](btop.1) : character based system monitor
 - [cbftp(1)](cbftp.1) : character based FTP client
+- [diagon(1)](diagon.1) : generate Ascii Art diagrams
 - [show_ascii_art(1)](show_ascii_art.1) : ASCII art generation and display
 - [show_moon(1)](show_moon.1) : display the phase of the Moon
 - [show_weather(1)](show_weather.1) : display a weather report
+- [termprofset(1)](termprofset.1) : manipulate terminal profiles and font sizes
 
 ## Videos
 

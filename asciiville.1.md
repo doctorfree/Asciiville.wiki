@@ -10,7 +10,7 @@ asciiville - Launch a terminal emulator and specified character based command, a
 and character based utilities
 
 # SYNOPSIS
-**asciiville** [-a] [-A] [-b] [-c command] [-C] [-d] [-f] [-F] [-g] [-i] [-I] [-jJ] [-k] [-l] [-L level] [-m] [-M] [-N] [-n num] [-p] [-P script] [-r] [-R] [-s song] [-S] [-t] [-T] [-v] [-V show] [-w] [-x] [-X] [-y] [-z] [-Z] [-u]
+**asciiville** [-a] [-A] [-b] [-c command] [-C] [-d] [-f] [-F] [-g] [-i] [-I] [-jJ] [-k] [-l] [-L level] [-m] [-M] [-N] [-n num] [-p] [-P script] [-r] [-R] [-s song] [-S] [-t] [-T] [-U] [-v] [-V show] [-w] [-W] [-x] [-X] [-y] [-Y] [-z] [-Z] [-u]
 
 Invoked without any arguments or with the `-i` argument, `asciiville` displays an interactive dialog menu.
 
@@ -25,12 +25,44 @@ The interactive menu interface provides three types of menu options. Some menu s
 
 Previously started tmux sessions and asciimatics scripts can be quickly and easily terminated by executing the `asciiville -k` command.
 
+Asciiville preferences are maintained in `$HOME/.config/asciiville/init`. Preferences set in interactive menu mode are preserved over invocations of `asciiville`. For example, if a command and terminal were selected in interactive menu mode then those selections will automatically be applied the next time `asciiville` is run.
+
+# CONFIGURATION
+
+The `asciiville` command initializes some configuration settings by reading
+the file `$HOME/.config/asciiville/init`. Example user configurable settings
+in `$HOME/.config/asciiville/init`:
+
+```
+ARTDIR=/usr/share/asciiville/art
+MUSEDIR=/usr/share/asciiville/music
+SONG=/home/ronnie/Music/Buckingham_Green.mp3
+ALTSONG=/Epic_Dramatic-Yuriy_Bespalov.wav
+AUDIO=1
+BROWSER=w3m
+COMMAND=newsboat
+FULLSCREEN=
+LOLCAT="lolcat"
+MTITLE="RSS Feeds"
+CURRENT=
+GNOME=1
+RETRO=
+TILIX=
+XFCE4=
+use_lolcat=1
+use_lol=YES
+journal="asciiville"
+style="fancy"
+art_font_size=6
+txt_font_size=24
+```
+
 # COMMAND LINE OPTIONS
 
 *Terminal/Command options:*
 
 **-c 'command'**
-: Indicates run 'command' in selected terminal window. If *command* is one of the special keywords (*maps*, *moon*, *search*, *speed*, *twitter*, *weather*) then display a map, the phase of the Moon, perform a web search, perform a speed test, run the command line twitter client, or display a weather report.
+: Indicates run 'command' in selected terminal window. If *command* is one of the special keywords (*maps*, *moon*, *news*, *search*, *speed*, *translate*, *twitter*, *weather*) then display a map, the phase of the Moon, run the `newsboat` RSS feed reader, perform a web search, perform a speed test, run the `got` text based translation tool, run the command line twitter client, or display a weather report.
 
 **-d**
 : Indicates use disk usage analyzer as command
@@ -59,8 +91,14 @@ Previously started tmux sessions and asciimatics scripts can be quickly and easi
 **-t**
 : Indicates use tilix terminal emulator
 
+**-U**
+: Indicates set command to Ninvaders
+
 **-w**
 : Indicates use w3m web browser as the default command
+
+**-W**
+: Indicates use cmatrix as the default command
 
 **-x**
 : Indicates use xfce4 terminal emulator
@@ -71,8 +109,11 @@ Previously started tmux sessions and asciimatics scripts can be quickly and easi
 **-y**
 : Indicates use ranger file manager as the default command
 
+**-Y**
+: Indicates use NetHack dungeon game as the default command
+
 **-z**
-: Indicates use mutt email client as the default command
+: Indicates use neomutt email client as the default command
 
 *ASCIImatics animation options:*
 
@@ -145,40 +186,46 @@ Previously started tmux sessions and asciimatics scripts can be quickly and easi
 
 # EXAMPLES
 **asciiville**
-: Launches `btop` system monitor running in a gnome-terminal emulator window. 
+: Launches `asciiville` in interactive mode with menu selections controlling actions rather than command line arguments, Btop System Monitor is the default command
 
-**asciiville -i**
-: Launches `asciiville` in interactive mode with menu selections controlling actions rather than command line arguments
+**asciiville -i -y**
+: Launches `asciiville` in interactive mode with Ranger File Manager selected as command rather than Btop System Monitor
 
 **asciiville -r -y**
-: Launches `ranger` file manager running in cool-retro-term terminal emulator. 
+: Launches `ranger` file manager running in cool-retro-term terminal emulator
 
 **asciiville -M -t**
-: Launches `mpcplus` music player running in Tilix terminal emulator. 
+: Launches `mpcplus` music player running in Tilix terminal emulator
 
 **asciiville -c maps**
-: Displays a zoomable map of the world using `mapscii`. 
+: Displays a zoomable map of the world using `mapscii`
 
 **asciiville -c moon**
-: Displays the Phase of the Moon using `wttr.in`. 
+: Displays the Phase of the Moon using `wttr.in`
+
+**asciiville -c news**
+: Launches the `newsboat` text based RSS feed reader in the current terminal
 
 **asciiville -c search**
-: Launches the `ddgr` command line web search in the current terminal window. 
+: Launches the `ddgr` command line web search in the current terminal window
+
+**asciiville -c translate**
+: Launches the `got` command line translation tool in the current terminal window
 
 **asciiville -c twitter**
-: Launches the `rainbowstream` command line Twitter client in the current terminal window. 
+: Launches the `rainbowstream` command line Twitter client in the current terminal window
 
 **asciiville -c weather**
-: Displays a weather report for your IP address location using `wttr.in`. 
+: Displays a weather report for your IP address location using `wttr.in`
 
 **asciiville -c cmus -g**
-: Launches the `cmus` music player client running in a gnome-terminal emulator window. 
+: Launches the `cmus` music player client running in a gnome-terminal emulator window
 
 **asciiville -f -t -z**
-: Launches `mutt` mail client in fullscreen mode running in a tilix terminal emulator window. 
+: Launches `neomutt` mail client in fullscreen mode running in a tilix terminal emulator window
 
 **asciiville -l -T -x**
-: Launches `lynx` web browser running in a tmux session in an xfce4-terminal window. 
+: Launches `lynx` web browser running in a tmux session in an xfce4-terminal window
 
 **asciiville -R -T**
 : Creates an asciinema recording of `btop` system monitor running in a tmux session
