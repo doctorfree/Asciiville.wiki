@@ -98,6 +98,15 @@ ANSI art is similar to ASCII art, but constructed from a larger set of 256
 letters, numbers, and symbols — often referred to as extended ASCII. ANSI art
 also contains special ANSI escape sequences that can be used to color text.
 
+<p float="left">
+Modern extended Ascii Art created with Asciiville<br/>
+  <img src="pics/tux.png" style="width:500px;height:700px;">
+  <img src="pics/julia.png" style="width:500px;height:700px;">
+  <img src="pics/marilyn.png" style="width:500px;height:700px;">
+  <img src="pics/ronandrachel.png" style="width:800px;height:660px;">
+  <img src="pics/yinyang.png" style="width:500px;height:700px;">
+</p>
+
 ## The Decline of ASCII and ANSI Art
 
 The rise of the Internet and graphical desktop environments saw the decline
