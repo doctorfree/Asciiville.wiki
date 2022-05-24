@@ -49,4 +49,8 @@ the ability to decorate files and directories and symbolic links and devices
 with ASCII representations of icons using
 [Nerd Fonts](https://www.nerdfonts.com/).
 
+## [arttime](https://github.com/reportaman/arttime)
+
+ARttime provides curated text-art with an alarm, timer, and notifications.
+
 More to come ...
