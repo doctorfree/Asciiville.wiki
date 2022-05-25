@@ -131,3 +131,18 @@ asciiville -V Cats -L 2
 
 Any of the slideshows in `/usr/share/asciiville/art/` can be viewed in a
 similar manner by providing the slideshow folder name to the `-V` argument.
+
+Asciiville ascii art viewing utilities including slideshow display utilize
+intelligent and configurable font size changes to render ascii art in higher
+quality. If you do not wish a gallery to be displayed in adaptive font mode
+then create an empty file named `.disable_font_size` in the art gallery folder.
+For example, to disable font size changes when displaying ascii art in the
+`/usr/share/asciiville/art/Cats/` folder, execute the command:
+
+```console
+sudo touch /usr/share/asciiville/art/Cats/.disable_font_size
+```
+
+Disabling font size changes is typically desired for gallery folders that
+contain traditional Ascii Art without the UTF-8 escape sequences that can
+be used to color the extended Ascii character set.
