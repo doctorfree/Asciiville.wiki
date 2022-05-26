@@ -53,4 +53,10 @@ with ASCII representations of icons using
 
 ARttime provides curated text-art with an alarm, timer, and notifications.
 
+## [ascii-image-converter](https://github.com/TheZoraiz/ascii-image-converter)
+
+Asciiville includes the *jp2a* image to ascii conversion utility. However, there
+are several other such converters, each with its own merits. One good digital
+image to ascii art conversion tool is `ascii-image-converter`.
+
 More to come ...

@@ -204,6 +204,7 @@ to install. Here are a few used by the Ascii Artists at Asciiville but not
 included in the Asciiville project:
 
 - [arttime](https://github.com/reportaman/arttime), curated text-art alarm/timer/notifications
+- [ascii-image-converter](https://github.com/TheZoraiz/ascii-image-converter), converts digital images to ascii art
 - [aview](http://aa-project.sourceforge.net/aview/), ASCII art image viewer: `sudo apt install aview`; `asciiview image.png`
 - [bat](https://github.com/sharkdp/bat), a `cat` clone with syntax highlighting and `git` integration
 - `cmatrix` : `sudo apt install cmatrix`; `cmatrix -a -b`
