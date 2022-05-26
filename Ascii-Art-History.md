@@ -143,8 +143,7 @@ also contains special ANSI escape sequences that can be used to color text.
 
 <p float="left">
 Modern extended Ascii Art created with Asciiville<br/>
-  <img src="pics/tux.png" width="40%">
-  <img src="pics/yinyang.png" width="50%">
+  <img src="pics/tux.png" width="50%">
 </p>
 
 ## The Decline of ASCII and ANSI Art
