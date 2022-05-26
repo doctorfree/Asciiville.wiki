@@ -10,7 +10,7 @@ asciiville - Launch a terminal emulator and specified character based command, a
 and character based utilities
 
 # SYNOPSIS
-**asciiville** [-a] [-A] [-b] [-c command] [-C] [-d] [-f] [-F] [-g] [-i] [-I] [-jJ] [-k] [-l] [-L level] [-m] [-M] [-N] [-n num] [-p] [-P script] [-r] [-R] [-s song] [-S] [-t] [-T] [-U] [-v] [-V show] [-w] [-W] [-x] [-X] [-y] [-Y] [-z] [-Z] [-u]
+**asciiville** [-a] [-A] [-b] [-c command] [-C] [-d] [-f] [-F] [-g] [-i] [-I] [-jJ] [-k] [-l] [-L level] [-m] [-M] [-N] [-n num] [-p] [-P script] [-r] [-R] [-s song] [-S] [-t] [-T] [-U] [-v] [-V show] [-w] [-W] [-x] [-X] [-y] [-Y] [-z] [-Z] [-u] [file1 [file2 ...]]
 
 Invoked without any arguments or with the `-i` argument, `asciiville` displays an interactive dialog menu.
 
@@ -25,13 +25,21 @@ The interactive menu interface provides three types of menu options. Some menu s
 
 Previously started tmux sessions and asciimatics scripts can be quickly and easily terminated by executing the `asciiville -k` command.
 
-Asciiville preferences are maintained in `$HOME/.config/asciiville/init`. Preferences set in interactive menu mode are preserved over invocations of `asciiville`. For example, if a command and terminal were selected in interactive menu mode then those selections will automatically be applied the next time `asciiville` is run.
+Asciiville preferences are maintained in `$HOME/.config/asciiville/config`. Preferences set in interactive menu mode are preserved over invocations of `asciiville`. For example, if a command and terminal were selected in interactive menu mode then those selections will automatically be applied the next time `asciiville` is run.
 
 # CONFIGURATION
 
-The `asciiville` command initializes some configuration settings by reading
-the file `$HOME/.config/asciiville/init`. Example user configurable settings
-in `$HOME/.config/asciiville/init`:
+The `asciiville` command initializes some configuration settings by reading the file `$HOME/.config/asciiville/config`. These are user configurable and saved each time the `asciiville` command exits. A sample Asciiville configuration file is provided below. In this sample configuration the *ARTDIR* is set to `/usr/share/asciiville/art`, the default Asciiville Ascii Art galleries folder. To change the Ascii Art galleries folder, modify this setting. For example, to change where `asciiville` looks for Ascii Art galleries, this setting could be modified to:
+
+```
+ARTDIR=${HOME}/Pictures/AsciiArt
+```
+
+Asciiville commands would then look in `$HOME/Pictures/AsciiArt` for Ascii Art galleries rather than `/usr/share/asciiville/art`.
+
+Of particular interest are the `art_font_size` and `txt_font_size` configuration settings. These control the size of the font used to display Ascii Art slideshows and the Figlet text in slideshows.  Individual display devices differ in resolution. Terminal emulator windows used for display of Ascii Art vary in number of rows and columns available. The Ascii Art included with Asciiville was generated in fairly high resolution. Reducing the `art_font_size` will decrease the amount of screen the art display requires while increasing that font size will increase the size of the art displayed. Similarly, decreasing or increasing the `txt_font_size` will shrink or enlargen the Figlet text displayed.  The default settings for these two configuration parameters are '4' and '20'. If the art displayed during a slideshow is too small or you wish to make it larger, change `art_font_size=4` to `art_font_size=6` and `txt_font_size=20` to `txt_font_size=24`. Some experimentation may be required to fit the art to your display and terminal emulator window.
+
+A sample Asciiville configuration file `$HOME/.config/asciiville/config`:
 
 ```
 ARTDIR=/usr/share/asciiville/art
@@ -57,12 +65,20 @@ art_font_size=6
 txt_font_size=24
 ```
 
+# SELECTING FILES AND FOLDERS
+
+In interactive menu mode, **asciiville** may prompt for the selection of ascii art file(s) and folders. The **asciiville** command utilizes the **ranger** file manager command for file and folder selection.
+
+Choosing a directory in Ranger is done by visiting a directory. Use the arrow keys to browse folders. Press 'Enter' to enter a directory. Create a new directory with `:mkdir <dirname>`. While in the directory you wish to select, quit Ranger with 'q'.
+
+Choosing a file in Ranger is done by visiting a directory and selecting a file. Use the arrow keys to browse folders. Press 'Enter' or 'Right Arrow' to enter a directory and 'Left Arrow' to go back up a directory. While in a directory, use the arrow keys to navigate to the file you wish to select. To select a single file, press 'Enter' when the file is highlighted. To select multiple files, press 'Space' and navigate to another file. All files selected with 'Space' will be added to your selections when you press 'Enter' on a selected file to complete the selection process.
+
 # COMMAND LINE OPTIONS
 
 *Terminal/Command options:*
 
 **-c 'command'**
-: Indicates run 'command' in selected terminal window. If *command* is one of the special keywords (*maps*, *moon*, *news*, *search*, *speed*, *translate*, *twitter*, *weather*) then display a map, the phase of the Moon, run the `newsboat` RSS feed reader, perform a web search, perform a speed test, run the `got` text based translation tool, run the command line twitter client, or display a weather report.
+: Indicates run 'command' in selected terminal window. If *command* is one of the special keywords (*maps*, *moon*, *news*, *reddit*, *search*, *speed*, *translate*, *twitter*, *weather*) then display a map, the phase of the Moon, run the `newsboat` RSS feed reader, perform a web search, perform a speed test, run the `got` text based translation tool, run the command line twitter client, or display a weather report.
 
 **-d**
 : Indicates use disk usage analyzer as command
@@ -162,7 +178,7 @@ txt_font_size=24
 **-V 'show'**
 : Displays an ascii art slide show
 
-    'show' can be Art, Fractals, Lyap, Mixed, Owls, Waterfalls
+    'show' can be one of 'Art', 'Doctorwhen', 'Dragonflies', 'Fractals', 'Friends', 'Iterated', 'Lyapunov', 'Nature', 'Owls', 'Space', 'Vintage', 'Wallpapers', or 'Waterfalls'
 
 **-Z**
 : Indicates do not play audio during slideshow/animation
@@ -183,6 +199,15 @@ txt_font_size=24
 
 **-u**
 : Displays this usage message and exits
+
+Remaining arguments are filenames of ascii art to display
+
+Ascii art filenames can be relative to the Ascii Art Gallery folder
+and need not specify the filename suffix. For example:
+
+**asciiville -L 2 Friends/tux Doctorwhen/Capitola_Village_Vivid**
+
+Invoked without any arguments, **asciiville** will display an interactive menu
 
 # EXAMPLES
 **asciiville**
@@ -205,6 +230,9 @@ txt_font_size=24
 
 **asciiville -c news**
 : Launches the `newsboat` text based RSS feed reader in the current terminal
+
+**asciiville -c reddit**
+: Launches the `tuir` text based Reddit UI in the current terminal
 
 **asciiville -c search**
 : Launches the `ddgr` command line web search in the current terminal window
