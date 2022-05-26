@@ -144,7 +144,7 @@ also contains special ANSI escape sequences that can be used to color text.
 <p float="left">
 Modern extended Ascii Art created with Asciiville<br/>
   <img src="pics/tux.png" width="40%">
-  <img src="pics/yinyang.png" width="40%">
+  <img src="pics/yinyang.png" width="60%">
 </p>
 
 ## The Decline of ASCII and ANSI Art
@@ -179,8 +179,8 @@ many interesting works of art and animation.
 
 <p float="left">
 Julia Set and Marilyn Monroe created with Asciiville<br/>
-  <img src="pics/julia.png" width="40%">
-  <img src="pics/marilyn.png" width="40%">
+  <img src="pics/julia.png" width="50%">
+  <img src="pics/marilyn.png" width="50%">
 </p>
 <p float="left">
 The author and a good friend created with Asciiville<br/>
