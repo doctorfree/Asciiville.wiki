@@ -178,9 +178,15 @@ components have breathed new life into the ASCII art community and produced
 many interesting works of art and animation.
 
 <p float="left">
-Modern extended Ascii Art created with Asciiville<br/>
+Julia Set created with Asciiville<br/>
   <img src="pics/julia.png" style="width:500px;height:700px;">
+</p>
+<p float="left">
+Classic photo of Marilyn Monroe created with Asciiville<br/>
   <img src="pics/marilyn.png" style="width:500px;height:700px;">
+</p>
+<p float="left">
+The author and a good friend created with Asciiville<br/>
   <img src="pics/ronandrachel.png" style="width:800px;height:660px;">
 </p>
 
