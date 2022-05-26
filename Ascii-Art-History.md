@@ -143,8 +143,8 @@ also contains special ANSI escape sequences that can be used to color text.
 
 <p float="left">
 Modern extended Ascii Art created with Asciiville<br/>
-  <img src="pics/tux.png" style="width:250px;height:350px;">
-  <img src="pics/yinyang.png" style="width:250px;height:350px;">
+  <img src="pics/tux.png" width="40%">
+  <img src="pics/yinyang.png" width="40%">
 </p>
 
 ## The Decline of ASCII and ANSI Art
@@ -178,12 +178,9 @@ components have breathed new life into the ASCII art community and produced
 many interesting works of art and animation.
 
 <p float="left">
-Julia Set created with Asciiville<br/>
-  <img src="pics/julia.png" style="width:500px;height:700px;">
-</p>
-<p float="left">
-Classic photo of Marilyn Monroe created with Asciiville<br/>
-  <img src="pics/marilyn.png" style="width:500px;height:700px;">
+Julia Set and Marilyn Monroe created with Asciiville<br/>
+  <img src="pics/julia.png" width="40%">
+  <img src="pics/marilyn.png" width="40%">
 </p>
 <p float="left">
 The author and a good friend created with Asciiville<br/>
