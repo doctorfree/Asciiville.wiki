@@ -48,6 +48,34 @@ Easter Wings<br/>
   <img src="pics/george-herbert-easter-wings.jpg" style="width:600px;height:800px;">
 </p>
 
+In the beginning, the written word did not consist of "text". The first written
+documents consisted of pictures or glyphs which represented ideas and objects,
+not letters or text characters.
+
+<p float="left">
+Hieroglyphics on a tomb in the Valley of the Kings in Luxor, Egypt
+<br/>
+  <img src="pics/hieroglyphics.jpg" style="width:512px;height:336px;">
+</p>
+
+Over time, the written word developed into symbols which looked more like
+present-day text. The very first text art pictures were drawn by hand.
+Creative people used ornamental penmanship to create wondrously beautiful
+documents and pictures. The monastic monks created breath-taking manuscripts
+which incorporated letters of text into their art. However, there were few
+other pieces of art that were made from text characters.
+
+<p float="left">Illuminated Manuscript, Canterbury Cathedral Canterbury, England, UK
+ca. 1971-1996 An illuminated letter R legenda sanctorium at the beginning of an
+illuminated story of Saint Ipolitus from a manuscript at Canterbury Cathedral
+<br/>
+  <img src="pics/rcanterbury.jpg" style="width:400px;height:512px;">
+</p>
+
+Ironically, Ascii Art turned the arc of its own history back on itself, from
+the beginning when documents were written with pictures to pictures written
+as a text document.
+
 ### Typewriter Art
 
 Text artists in the 19th century invented a novel technique for creating art:
@@ -84,6 +112,21 @@ short small combinations of characters which represented the user's
 emotional state - happy, sad, angry, and more. Email messages and
 Usenet newsgroups were littered with :) and {:> and the Golden Age
 of ASCII art flourished throughout the 1990s.
+
+In the mid-1990s many Ascii Artists flourished online. One such artist,
+[Joan G. Stark](https://en.wikipedia.org/wiki/Joan_Stark), also known by
+her pseudonym 'Spunk' or her initials 'jgs', was particularly prolific
+and talented. From 1996 to 2003 Stark created several hundred works of art,
+most of which were posted to the Usenet newsgroup alt.ascii.art. Between 1996
+and 1998 her website received over 250,000 unique visitors. Stark's involvement
+in ASCII art has been taken as an example of increased online participation by
+women, and her imagery as an example of ASCII art becoming "softer, more
+stereotypically feminine."
+
+<p float="left">
+  <img src="pics/jgseagle.jpg" style="width:340px;height:412px;">
+<br/>Ascii representation of an eagle by Joan G. Stark<br/>
+</p>
 
 This technique of representing images as text found its way into the source
 code of computer programs as a way to represent company or product logos.
