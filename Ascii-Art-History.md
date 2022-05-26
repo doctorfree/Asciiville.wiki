@@ -143,11 +143,8 @@ also contains special ANSI escape sequences that can be used to color text.
 
 <p float="left">
 Modern extended Ascii Art created with Asciiville<br/>
-  <img src="pics/tux.png" style="width:500px;height:700px;">
-  <img src="pics/julia.png" style="width:500px;height:700px;">
-  <img src="pics/marilyn.png" style="width:500px;height:700px;">
-  <img src="pics/ronandrachel.png" style="width:800px;height:660px;">
-  <img src="pics/yinyang.png" style="width:500px;height:700px;">
+  <img src="pics/tux.png" style="width:250px;height:350px;">
+  <img src="pics/yinyang.png" style="width:250px;height:350px;">
 </p>
 
 ## The Decline of ASCII and ANSI Art
@@ -179,6 +176,13 @@ by many recent advances like [Figlet Fonts](http://www.figlet.org/),
 and more. These modern utilities and character based
 components have breathed new life into the ASCII art community and produced
 many interesting works of art and animation.
+
+<p float="left">
+Modern extended Ascii Art created with Asciiville<br/>
+  <img src="pics/julia.png" style="width:500px;height:700px;">
+  <img src="pics/marilyn.png" style="width:500px;height:700px;">
+  <img src="pics/ronandrachel.png" style="width:800px;height:660px;">
+</p>
 
 ## Appendix
 
