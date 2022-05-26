@@ -45,7 +45,7 @@ and "The Altar" in George Herbert's The Temple (1633):
 
 <p float="left">
 Easter Wings<br/>
-  <img src="pics/george-herbert-easter-wings.jpg" style="width:600px;height:800px;">
+  <img src="pics/george-herbert-easter-wings.jpg" width="60%">
 </p>
 
 In the beginning, the written word did not consist of "text". The first written
@@ -112,6 +112,29 @@ short small combinations of characters which represented the user's
 emotional state - happy, sad, angry, and more. Email messages and
 Usenet newsgroups were littered with :) and {:> and the Golden Age
 of ASCII art flourished throughout the 1990s.
+
+As usual, recording artist Todd Rundgren was out ahead of the wave on
+this phenomenon as well. In 1974 Rundgren released the double album
+"Todd" which contained a poster insert portraying Rundgren's head
+composed of a list of names of fans that had sent back the postcard
+included within the sleeve of his previous release, "A Wizard,
+a True Star". Rundgren had created the Ascii Selfie.
+
+<p float="left">
+  <img src="pics/todd.jpg" width="50%">
+<br/>Poster insert from 1974 double album "Todd"<br/>
+</p>
+
+Todd was not the first Ascii Artist to render a portrait in text.
+During the Korean War (circa 1950), a very talented Korean named
+'Gwang Hyuk Lee' made a  hand drawn text picture depicting Jesus.
+He used the entire text in the Bible's "Book of John" to create
+this image.
+
+<p float="left">
+  <img src="pics/jesus.jpg" width="60%">
+<br/>Portrait of Jesus using text from the Book of John<br/>
+</p>
 
 In the mid-1990s many Ascii Artists flourished online. One such artist,
 [Joan G. Stark](https://en.wikipedia.org/wiki/Joan_Stark), also known by
