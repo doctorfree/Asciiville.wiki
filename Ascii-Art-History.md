@@ -1,5 +1,5 @@
 <p float="left">
-  <img src="pics/NYT.jpg" style="width:700px;height:400px;">
+  <img src="pics/NYT.jpg" width="90%">
 <br/>New York Times, October 11, 1966: Studies in Perception I - Computer Nude<br/>
 </p>
 
@@ -121,7 +121,7 @@ included within the sleeve of his previous release, "A Wizard,
 a True Star". Rundgren had created the Ascii Selfie.
 
 <p float="left">
-  <img src="pics/todd.jpg" width="50%">
+  <img src="pics/todd.jpg" width="60%">
 <br/>Poster insert from 1974 double album "Todd"<br/>
 </p>
 
@@ -166,7 +166,7 @@ also contains special ANSI escape sequences that can be used to color text.
 
 <p float="left">
 Modern extended Ascii Art created with Asciiville<br/>
-  <img src="pics/tux.png" width="50%">
+  <img src="pics/tux.png" width="60%">
 </p>
 
 ## The Decline of ASCII and ANSI Art
@@ -206,7 +206,7 @@ Julia Set and Marilyn Monroe created with Asciiville<br/>
 </p>
 <p float="left">
 The author and a good friend created with Asciiville<br/>
-  <img src="pics/ronandrachel.png" style="width:800px;height:660px;">
+  <img src="pics/ronandrachel.png" width="90%">
 </p>
 
 ## Appendix
@@ -240,7 +240,7 @@ This was the computer that made the first computer nude AND it was HAL's
 voice singing "Daisy"!!!
 
 <p float="left">
-  <img src="pics/computer-nude-artists.png" style="width:800px;height:800px;">
+  <img src="pics/computer-nude-artists.png" width="90%">
 Ken Knowlton and Leon Harmon<br/>
 </p>
 
