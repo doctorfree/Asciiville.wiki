@@ -151,6 +151,12 @@ stereotypically feminine."
 <br/>Ascii representation of an eagle by Joan G. Stark<br/>
 </p>
 
+Spunk's website on Geocities is defunct but has been archived by
+the Internet Archive at
+[https://web.archive.org/web/20091028050914/http://www.geocities.com/spunk1111](https://web.archive.org/web/20091028050914/http://www.geocities.com/spunk1111) where one
+can still find what is perhaps the
+[most extensive history of ASCII Art ever produced](https://web.archive.org/web/20091028050914/http://www.geocities.com/spunk1111/history.htm).
+
 This technique of representing images as text found its way into the source
 code of computer programs as a way to represent company or product logos.
 In some cases, the entire source code of a program is a piece of ASCII art.
