@@ -59,4 +59,9 @@ Asciiville includes the *jp2a* image to ascii conversion utility. However, there
 are several other such converters, each with its own merits. One good digital
 image to ascii art conversion tool is `ascii-image-converter`.
 
+## [artem](https://github.com/FineFindus/artem)
+
+Artem is a command line tool to convert images to ascii art, similar to
+Asciiville's `jp2a`.
+
 More to come ...
