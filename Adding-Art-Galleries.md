@@ -1,16 +1,16 @@
 # Adding or Viewing an ASCII Art Gallery
 
 Asciiville includes several ASCII Art galleries produced by the renowned
-Ascii Artist, Doctorwhen. These galleries can be viewed by opening
+Ascii artist, Doctorwhen. These galleries can be viewed by opening
 `asciiville` in interactive menu mode (execute `asciiville` with no
 arguments or the `-i` argument). From the main Asciiville menu select
-*Ascii Art Slideshows* then select an Ascii Art slideshow to view from
+*Ascii Art* then select an Ascii Art slideshow to view from
 the list of slideshows available in the Asciiville Art menu.
 
 Additional ASCII Art galleries can be added to the Asciiville Art menu
 by creating and populating a directory in `/usr/share/asciiville/art/`
 with ASCII Art files. The convention in Asciiville is for ASCII Art
-filenames to end with the suffix `.asc` so generate or locate ASCII Art
+filenames to end with the suffix `.asc`. Generate or locate ASCII Art
 files, make sure the filenames end in `.asc`, and copy them to a new
 folder in `/usr/share/asciiville/art/`. The new ASCII Art gallery will
 show up in the menu listing the available ASCII Art slideshows the next
@@ -22,6 +22,7 @@ time you run `asciiville`.
     1. [Using show_ascii_art to generate ASCII Art](#using-show_ascii_art-to-generate-ascii-art)
     1. [Using asciiville menus to generate ASCII Art](#using-asciiville-menus-to-generate-ascii-art)
 1. [Viewing an ASCII Art Gallery](#viewing-an-ascii-art-gallery)
+1. [Customizing an ASCII Art Gallery](#customizing-an-ascii-art-gallery)
 
 ## Generating ASCII Art
 
@@ -36,7 +37,7 @@ The `show_ascii_art` command can be used to generate ASCII Art by supplying
 it with an input folder of existing images and a desired output folder to
 hold the generated ASCII Art files. To do so, invoke the command as follows:
 
-`show_ascii_art -I <input folder> -O <output folder>`
+`show_ascii_art -b -I <input folder> -O <output folder>`
 
 For example, the command `show_ascii_art -I /u/pics/beach -O /u/pics/asciibeach`
 would convert all of the image files  in the `/u/pics/beach` folder into
@@ -66,7 +67,7 @@ other hand, sometimes lower resolution ASCII Art is appealing. It's up to you.
 When the `asciiville` command is invoked in interactive menu mode the main
 menu contains an entry *Generate ASCII Art*. Selecting this menu entry will
 prompt the user to select an image input directory. Answering 'y' to the
-input directory prompt executed the Ranger file manager in directory selection
+input directory prompt executes the Ranger file manager in directory selection
 mode. Use the arrow keys to browse folders, press `Enter` to enter a directory,
 and create a new directory with `:mkdir <dirname>`. While in the directory you
 wish to select, quit Ranger with 'q' and that directory will be selected as
@@ -91,7 +92,7 @@ up in the menu listing the available ASCII Art slideshows.
 
 To view your new gallery, open `asciiville` in interactive menu mode
 by executing the `asciiville` command. In the main menu, select the
-first menu entry, "Ascii Art Slideshows". This will display a menu of
+first menu entry, "Ascii Art". This will display a menu of
 slideshows to select from. One of the slideshow menu choices should be
 the new gallery you have created. It will be displayed along with the
 Asciiville standard slideshows as a menu entry named:
@@ -101,12 +102,12 @@ Asciiville standard slideshows as a menu entry named:
 ```
 
 For example, if the directory name of the new gallery you added is
-`/usr/share/asciiville/art/Cats` then the Ascii Art Slideshows menu
+`/usr/share/asciiville/art/Cats` then the *Ascii Art* menu
 entry for your new gallery will be "*Cats Art Slideshow*". This menu
 also contains entries to set some options for the slideshow. You can
-specify whether to use audio, what song to play, which terminal to
-use for display of the slideshow, and more. Select the options you
-desire or use the default settings and then select the menu entry of
+specify the font size, whether to use audio, what song to play, which
+terminal to use for display of the slideshow, and more. Select the options
+you desire or use the default settings and then select the menu entry of
 your new gallery slideshow by entering the number of the entry or the
 name of your gallery folder then pressing 'Enter'.
 
@@ -129,8 +130,16 @@ or, if you prefer to use animated Lolcat coloring for the slideshow text:
 asciiville -V Cats -L 2
 ```
 
+To view 25 randomly selected images from an Ascii Art gallery:
+
+```console
+asciiville -V Cats -E 25
+```
+
 Any of the slideshows in `/usr/share/asciiville/art/` can be viewed in a
 similar manner by providing the slideshow folder name to the `-V` argument.
+
+## Customizing an ASCII Art Gallery
 
 Asciiville ascii art viewing utilities including slideshow display utilize
 intelligent and configurable font size changes to render ascii art in higher
@@ -143,22 +152,50 @@ An example Asciiville gallery configuration file can be found in
 ```
 scale_art_font=2
 scale_txt_font=1
-disable_font_size=
+set_font_size=1
 uses_ansi_escape=
+show_filename=
 ```
 
 In this example, `scale_art_font=2` indicates double the font size used for
 ascii art display; `scale_txt_font=1` indicates no change to the text font
-size used for ascii art text display; `disable_font_size=` indicates do not
-disable font size changes; and `uses_ansi_escape=` indicates this gallery's
-ascii art does not utilize ANSI escape sequences to color its text.
+size used for ascii art text display; `set_font_size=1` indicates make
+font size changes; `uses_ansi_escape=` indicates this gallery's
+ascii art does not utilize ANSI escape sequences to color its text; and
+`show_filename=` indicates do not display the ascii art filename below
+the displayed art.
 
 The default settings for Asciiville ascii art galleries is:
 
 ```
 scale_art_font=1
 scale_txt_font=1
-disable_font_size=
+set_font_size=1
 uses_ansi_escape=1
+show_filename=
 ```
 
+Ascii Art files can be compressed with `gzip` to preserve disk space.
+For example, if you wish to compress the newly added `Cats` gallery art:
+
+```console
+cd /usr/share/asciiville/art/Cats
+sudo gzip *.asc
+```
+
+Asciiville Ascii Art display utilities recognize and decompress compressed
+Ascii Art automatically with very little overhead. Note that the file sizes
+of Ascii Art generated from standard image formats can be larger than the
+original image files. This is partly due to the fact that many standard
+image formats use compression and also due to the ANSI escape sequences
+used to color Ascii Art. However, once compressed using `gzip`, Ascii Art
+files are typically much smaller than the image files used for input in
+the conversion process. One drawback of compressing Ascii Art files is
+the compressed file cannot be viewed simply with `cat filename.asc`, but
+must first be decompressed before viewing. This drawback is easily
+surmounted either by using Asciiville to view compressed Ascii Art or
+invoking `gzip` to display the compressed files:
+
+```console
+gzip -cd /usr/share/asciiville/art/Cats/mycat.asc.gz
+```
