@@ -1,3 +1,7 @@
+<p float="center">
+  <img src="pics/asciiville.png" width="80%">
+</p>
+
 # Asciiville Wiki
 
 Welcome to Asciiville!
