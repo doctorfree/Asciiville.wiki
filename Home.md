@@ -1,8 +1,8 @@
-<p float="center">
-  <img src="pics/asciiville.png" width="80%">
-</p>
-
 # Asciiville Wiki
+
+<div align="center"><p>
+  <img src="pics/asciiville.png" style="width:800px;height:140px;">
+</p></div>
 
 Welcome to Asciiville!
 
